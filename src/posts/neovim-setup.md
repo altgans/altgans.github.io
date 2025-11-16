@@ -576,6 +576,15 @@ I noticed that _>>_ got rendered as ▋ in some cases.
 After some digging,
 I found [the culprint](https://github.com/MeanderingProgrammer/render-markdown.nvim?tab=readme-ov-file#block-quotes).
 
+## Neovim keep cursor centered
+
+I want to keep the cursor centered after jumping,
+i.e. automatically do `jzz`.
+
+Could use [GitHub - arnamak/stay-centered.nvim: A neovim plugin to keep your cursor at the center of the screen.](https://github.com/arnamak/stay-centered.nvim),
+but this doesn't work for me. 
+The cursor always jumps back and prevents me from navigating.
+
 ## Markdown Sticky Headings
 
 Using `nvim-treesitter-context`,
@@ -751,4 +760,3 @@ so let's see for how long this stays useful.
 	- [GitHub - drybalka/tree-climber.nvim](https://github.com/drybalka/tree-climber.nvim?tab=readme-ov-file)
 - TODO: learn about marks in nvim
     - [GitHub - ThePrimeagen/harpoon at harpoon2](https://github.com/ThePrimeagen/harpoon/tree/harpoon2)
-

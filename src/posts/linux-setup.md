@@ -1145,3 +1145,33 @@ just found out that niri cursor theme can be changed in the config!
 2025-11-09 17:46
 fixed the notifications with `niri-session`!
 needed to create a `mako` config..
+
+2025-11-14 19:38
+looking for a way to quickly preview audio files from a big collection of many
+files
+added [boydaihungst/mediainfo.yazi](https://github.com/boydaihungst/mediainfo.yazi?tab=readme-ov-file) to `yazi`, but this just shows metadata
+now looking into cli music players
+installed `cmus`, does the job
+
+2025-11-14 22:10
+discovered [dberry/tag](https://github.com/jdberry/tag), which is a MacOSX file system tagger -- is something like this also available on Linux?
+either [tagspaces/tagspaces](https://github.com/tagspaces/tagspaces?tab=readme-ov-file) (paid?) or [TMSU](https://tmsu.org/)
+TODO come up with a filename tag system,
+to always find files,
+even at work
+then we can just use `rg` and `fd` to find them
+E: could provide hierarchy via johnny decimal tags at the beginning of each file. Then add additional tags
+what kind of tag structure? PARA tags?
+need to be sure to stay flexible, but also be able to merge tags
+could use filename[tag1]
+could use filename--tag1--tag2 (i prefer this)
+[[filesystem-tagging]]
+
+2025-11-14 23:04
+RANDOM one of the coolest things I've seen this year -- [AI World Clocks](https://clocks.brianmoore.com/)
+installed `tmsu`
+just read that TMSU does not automatically track file system changes, ie. if a file moves or gets renamed
+
+2025-11-15 18:50
+installed `pactree` to check dependencies of a package
+`pactree -r` allows to see which package requires the target package

@@ -67,6 +67,11 @@ will take some time
 - [tatuylonen/wiktextract: Wiktionary dump file parser and multilingual data extractor](https://github.com/tatuylonen/wiktextract)
 - https://github.com/freedict/fd-dictionaries/wiki/Import-Centre
 - [dwyl/english-words: A text file containing 479k English words ](https://github.com/dwyl/english-words?tab=readme-ov-file)
+- [GitHub - orgtre/google-books-ngram-frequency: Word/n-gram frequency lists for the Google Books Ngram Corpus (v3, all languages) with Python code](https://github.com/orgtre/google-books-ngram-frequency?tab=readme-ov-file#the-underlying-corpus)
+- [Liste de fréquence lexicale | éduscol | Ministère de l'Éducation nationale](https://eduscol.education.fr/186/liste-de-frequence-lexicale)
+- [150+ French Vocabulary Lists - Learn French Words & Phrases](https://www.frenchtoday.com/blog/french-vocabulary/)
+
+
 ### Database
 ### Binary
 
