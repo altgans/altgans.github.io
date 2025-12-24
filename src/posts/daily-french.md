@@ -355,3 +355,56 @@ Je dois nettoyer mes poêles et casseroles.
    - Règle : "Mes" s'accorde avec les noms pluriels.
 
 
+
+## 2025-11-17 22:22
+
+C'est demain, je suis fatigué, et j'écrire un peu de français.
+Le team national du foot de Alemande vaincrent Slovaquie.
+Devant mon fenêtre, plus du personnes faisont du bruyant et chantent.
+Je ne veux pas avoir un réunion pour travail à huit heure.
+Hier, il fait un peu du DJ'ing.
+
+### Correction
+
+Demain, c’est lundi, je suis fatigué et j’écris un peu en français.  
+L’équipe nationale de football d’Allemagne a vaincu la Slovaquie.  
+Devant ma fenêtre, plein de gens font du bruit et chantent.  
+Je n’ai pas envie d’avoir une réunion de travail à huit heures.  
+Hier, j’ai fait un peu de DJing.
+
+### Version un peu plus fluide et naturelle:
+
+Je suis crevé, demain c’est lundi et j’essaie d’écrire un peu en français.  
+L’équipe d’Allemagne a battu la Slovaquie.  
+Devant ma fenêtre, il y a plein de monde qui fait du bruit et qui chante.  
+Je n’ai vraiment pas envie d’une réunion de boulot à 8 h du matin…  
+Hier soir, j’ai fait un peu de DJing.
+
+
+## 2025-11-25 18:22
+
+Je doix faire plus du choses.
+Je doix ecrire un peu du Francais.
+Je doix trouver mon dîner.
+Je suis fatigue, naturellement.
+Je ne fait pas du sport.
+Mais, hier, je cusiner tres bon.
+Un pot-au-feu du chou,
+avec tres du piments fortes,
+et un peu du soja,
+aussi.
+Délicieux!
+
+### Correction
+
+Je dois faire plus de choses.
+Je dois écrire un peu de français.
+Je dois trouver mon dîner.
+Je suis fatigué, naturellement.
+Je ne fais pas de sport.
+Mais hier, j’ai très bien cuisiné :
+un pot-au-feu au chou,
+avec beaucoup de piments forts
+et un peu de soja
+aussi.
+Délicieux !

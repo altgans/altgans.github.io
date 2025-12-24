@@ -1175,3 +1175,115 @@ just read that TMSU does not automatically track file system changes, ie. if a f
 2025-11-15 18:50
 installed `pactree` to check dependencies of a package
 `pactree -r` allows to see which package requires the target package
+
+2025-11-21 12:14
+looking into miracast and if my laptop suports Wifi Direct
+`iw dev`, `iw dev <adapter> info`, and `iw list | grep -A 20 "Supported interface modes"` >> look for P2P supported
+there is also sunlight-moonshine for game streaming -- I want to have a big screen for gaming, and stream my games there, instead of using a steam machine
+
+2025-11-24 16:12
+set up [fzf shell-integration](https://github.com/junegunn/fzf?tab=readme-ov-file#setting-up-shell-integration)
+this allows me to press `C-R` to fzf my previous command history
+also adds `C-T` to select files
+
+2025-11-24 19:27
+looking into `atuin`,
+which promises to be even cooler than the `fzf` search
+
+2025-11-30 15:43
+installed `reaper` and `reapack`, an audio DAW
+nvm, it's paid :)
+
+2025-12-01 13:02
+SD card arrived, want to install raspberry pi OS
+need to flash the image to the sd card
+`rpi-imager` fails because it doesn't find `kvantum` (which is installed)
+installing `flatpak`
+`rpi-imager` starts, but doesn't want to write to SD card
+removed `flatpak`
+installed `etcher` and `usbimager`
+now trying it via cli directly :: verify with `lsblk -f`, then `sudo xzcat ~/Downloads/2025-10-28-raspberry-pi-os-bookworm-arm64.img.xz | sudo dd of=/dev/sdb bs=4M conv=fsync status=progress`
+finally `sync`, `sudo eject /dev/sdb`
+works
+
+2025-12-01 15:29
+want to find ssh-able devices in my network, as IPs get assigned dynamically
+installed `ifconfig` and `nmap`
+
+2025-12-01 21:09
+finished setting up [[pihole]]
+looking into document viewers
+installed `sioyek` and (re)installed `paperless`
+removed `imv`
+I guess `oculante` is the top choice, although I'd like a button to move the currently viewed image to another folder
+Maybe I don't want a viewer but instead a photo gallery manager?
+instaled `photoqt`, but doesn't do tags
+looking at `immich`
+bah, I don't like self-hosted containers
+use `podman stop $(podman ps -q)` to stop all running docker containers
+
+2025-12-05 17:13
+want to connect to my new LG OLED tv via Miracast
+`gnome-network-displays` finds the tv, but then just shows 'error' when connecting
+The guide on [Miracast on Linux: A Comprehensive Guide — linuxvox.com](https://linuxvox.com/blog/miracast-linux/) has a few commands I can run, but then fails on the most critical step -- showing how to actually cast my screen
+it seems that my Google Pixel also does not support Miracast
+I am definitely not getting a chromecast!
+tried with `miraclecast`, to no avail
+gave up and provided the tv with internet..
+set up dev mode >> [Dev Mode | webOS Homebrew](https://www.webosbrew.org/devmode/) (ensure that you have the right country when registering..)
+installed [webosbrew/dev-manager-desktop](https://github.com/webosbrew/dev-manager-desktop?tab=readme-ov-file)
+struggled to connect to the TV
+installed `ares-cli` : `npm install -g @webos-tools/cli`
+used `ares-setup-device` > add to get the right SSH key (found in .ssh) folder
+reused the ssh key to add the tv to dev-manager-desktop
+installed a bunch of applications
+
+2025-12-05 19:52
+installed `moonlight` on the tv
+installed `sunshine` on linux, started it
+can access sunshine from https://localhost:47990/apps
+added a .desktop file for sunshine
+
+2025-12-05 19:54
+added an auto-refresh for the webos-tokens : [LucifersCircle/webOS-Token-Refresh: Intended to refresh your webOS Dev Token on a set schedule with logs.](https://github.com/LucifersCircle/webOS-Token-Refresh)
+also took a look at `tvheadend`, but it requires a satellite connection/tuner
+
+2025-12-05 20:07
+removed `mkchromecast` and `gnome-network-displays`
+
+2025-12-05 20:29
+blocked LG webOS updates, as I don't want things to suddenly not work anymore
+added the following as `file:///home/user/pihole/my_adlist.txt`:
+
+```text
+snu.lge.com
+su.lge.com
+lgtvonline.lge.com
+```
+
+2025-12-21 17:22
+installed `shotwell`, like it at lot from the first glance
+now I just need a strategy to backup and sync all my photos across devices + synology
+maybe Quickconnect? Or mounting the NAS? 
+TODO: set up Tailscale
+
+2025-12-22 00:38
+looking to create a windows install stick >> [[windows]]
+installed `ventoy`
+created bootable *bazzite* stick with 
+`lsblk` then `sudo dd bs=4M if=bazzite-gnome-nvidia-stable-live.iso of=/dev/sda1 status=progress oflag=sync`
+
+2025-12-24 20:41
+the bazzite stick doesn't work... it fails with a >grub recovery cli
+tried installing `unetbootin`, `rufus`, `etcher` these are all incompatible and don't work
+now trying with `ventoy` or plain `dd` again
+also installing Fedora `mediawriter` via flatpak.. (doesn't work either)
+check bad blocks on USB with `sudo badblocks -w -s -o error.log /dev/sdX`
+
+2025-12-24 23:11
+I had to do `sudo ventoy -i /dev/sda` instead of `ventoy sda`..
+TODO: how to show the notification history on linux?
+
+2025-12-24 23:33
+ventoy seems to work,
+but the bazzite live ISO shows a black screen

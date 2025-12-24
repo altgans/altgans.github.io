@@ -168,7 +168,6 @@ return {
 
 Source: [Plugins | LazyVim](https://www.lazyvim.org/configuration/plugins#-disabling-plugins)
 
-
 ## Change which-key description to name the plugin
 
 Example: `<spc>sr` opens search & replace,
@@ -188,6 +187,10 @@ TODO: change the keymap descriptions to also show the originating plugin
 
 2025-10-30 17:38 
 could set up [kevinhwang91/nvim-ufo: Not UFO in the sky, but an ultra fold in Neovim.](https://github.com/kevinhwang91/nvim-ufo)
+
+2025-11-25 18:47 DONE: set up ufo.
+For some reason all folds close automatically.
+I definitely don't like that...
 
 ## Improve datetime snippet 
 
@@ -249,7 +252,6 @@ Apparently not supported, as it is not in line with the 'vim philosophy'. We can
 
 E: It seems the way to go is TreeSitter text objects manipulation with `mini.ai`?
 
-
 ## Useful Markdown keybinds
 
 N = normal mode, V = visual mode, I = insert mode
@@ -261,8 +263,6 @@ N = normal mode, V = visual mode, I = insert mode
 - `<leader>ss` :: symbol picker (jump to markdown heading)
   - `<leader>sr` :: symbol picker across project root
   - `<leader>sb` :: buffer line search (find words/lines)
-
-
 
 ## Indent lists and text in Markdown files
 
@@ -371,7 +371,6 @@ Jump with `]s` and `[s`
 Press `:h <option>` to see the help text.
 Check an options current value with `:set <option>?`.
 Set the option in your config with `vim.opt.option` (almost always).
-
 
 ## Neovim enable cursor line and column
 
