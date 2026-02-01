@@ -32,3 +32,10 @@ but sometimes relatives require assistance.
 
 For pure gaming,
 maybe a Linux install ([[installing-bazzite|Bazzite]]?) is a better serve.
+
+## Post-Install
+
+- Download ninite to install Firefox and Thunderbird
+- Download Office
+- Debloat 
+- Change the win 11 start menu

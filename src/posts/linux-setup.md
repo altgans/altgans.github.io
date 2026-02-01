@@ -1287,3 +1287,17 @@ TODO: how to show the notification history on linux?
 2025-12-24 23:33
 ventoy seems to work,
 but the bazzite live ISO shows a black screen
+
+2026-01-23 20:52
+reinstalled `paru`, as it broke due to broken *libalpm* dependencies
+(reinstalled via git)
+uninstalled `niriswitcher`, as `niri` now has a default alt-tab functionality
+
+2026-02-01 15:40
+created a private notes folder, as some things I don't want to publish and don't trust Github private so much :)
+added a `;d2` and a `;t` macro, which create a h2 date heading and a todo respectively
+also added a fish function `,n` to touch and open a monthly log book file in the private folder
+
+2026-02-01 15:43
+now looking into jj and how to initialize and configure it 
+added `jj util completion fish | source` to fish config
