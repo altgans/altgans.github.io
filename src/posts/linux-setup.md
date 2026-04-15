@@ -153,9 +153,9 @@ TODO: Look at <https://github.com/topgrade-rs/topgrade> aswell
 
 `paru -Sua --upgrademenu`
 
-## log
+## Log
 
-2025-10-15
+### 2025-10-15
 changed `pacman.conf` to enable
 
 ```conf
@@ -168,7 +168,7 @@ HoldPkg     = pacman glibc <...system packages>
 VerbosePkgLists
 ```
 
-2025-10-15 22:03
+### 2025-10-15 22:03
 changed `paru.conf`
 
 ```conf
@@ -188,20 +188,20 @@ FileManager = lf
 #Sudo = doas
 ```
 
-2025-10-15 22:24
+### 2025-10-15 22:24
 set up `doas` (OpenDoas)
 
 ```conf
 permit persist setenv {PATH=/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/sbin} :wheel
 ```
 
-2025-10-15 22:48
+### 2025-10-15 22:48
 removed opendoas again, as it needs to be rebuilt to support fingerprint/PAM
 
-2025-10-15 23:02
+### 2025-10-15 23:02
 added tidal-hifi and enables scrobble to last.fm and musicbrainz DBs
 
-2025-10-15 23:15
+### 2025-10-15 23:15
 will look into `ghostty` as alternative to `kitty`
 there is also `wezterm`
 not sure I like `ghostty`, will stay with `kitty`
@@ -227,16 +227,16 @@ window-decoration = false
 bell-features = no-audio
 ```
 
-2025-10-16 17:32
+### 2025-10-16 17:32
 will replace `ranger` with `yazi` (skipping `lf`)
 looks great out of the box
 DONE: config `yazi`
 
-2025-10-16 17:38
+### 2025-10-16 17:38
 TODO: configure my `starship` shell prompt
 look at Geist font for terminal
 
-2025-10-17 17:16
+### 2025-10-17 17:16
 how to improve `ghostty` startup?
 it is way slower than `kitty`
 it is slow because of GTK; we can try to run an empty shell at startup, as subsequent `ghostty` windows are faster
@@ -245,21 +245,21 @@ it is slow because of GTK; we can try to run an empty shell at startup, as subse
 spawn-at-startup  "ghostty --gtk-single-instance=true --quit-after-last-window-closed=false --initial-window=false"
 ```
 
-2025-10-17 17:27
+### 2025-10-17 17:27
 add a command-not-found hook to explain missing commands
 interesting packages: `pay-respects`, `filkoll`, `find-the-command`
 decided on `filkoll`, as `pay-respects` looks as if it does too much (and needs more config) and `find-the-command` looks abandoned
 enabled `filkoll` update-service: `sudo systemctl enable --now filkoll-update.timer`
 enabled `filkoll`: `source /usr/share/doc/filkoll/command-not-found.fish`
 
-2025-10-17 17:46
+### 2025-10-17 17:46
 I have to say I really like how crispy all the fonts look on `ghostty`
 
-2025-10-17 17:58
+### 2025-10-17 17:58
 choosing `starship` over `oh my posh`, as i value my time :)
 TODO: choose sane PDF and document viewer (maybe steal from Omarchy)
 
-2025-10-17 20:52
+### 2025-10-17 20:52
 how to list user-installed packages? (so I know which PDF tools I have installed)
 TODO: agree on a single git gui (`lazygit`, `gitui`)
 TODO: use timeshift for backups (to external drive? stick?)
@@ -267,7 +267,7 @@ TODO: vim-keys on zen-browser
 TODO: add niri hotkey to turn neovim into 80 chars width terminal (for better readability and line break)
 TODO: CLI reminder when not using the most fancy-rust tools (`ls` instead of `lsd`. Best to also add an alias)
 
-2025-10-17 21:52
+### 2025-10-17 21:52
 want to set up autosave for `nvim`
 find a plugin
 figure out how to install the plugin (auto-save.nvim)
@@ -284,7 +284,7 @@ DONE: does `mise` also means I can remove my python install? (no, python is requ
 activate `mise` in fish: `echo 'mise activate fish | source' >> ~/.config/fish/config.fish`
 actually don't need to install luarocks..
 
-2025-10-17 22:43
+### 2025-10-17 22:43
 autosave set up!
 
 ```lua
@@ -339,7 +339,7 @@ return {
 }
 ```
 
-2025-10-17 22:44
+### 2025-10-17 22:44
 TODO: ghostty doesn't ready my SSH key for github pushes..
 setting up starship
 `mkdir -p ~/.config && touch ~/.config/starship.toml`
@@ -349,7 +349,7 @@ figuring out how to add support for TOML schemas to nvim
 thinking about adding yanky.nvim
 added `taplo` to `nvim`, but now I get _this file has been excluded_
 
-2025-10-17 23:41
+### 2025-10-17 23:41
 fixed it
 
 ```lua
@@ -375,7 +375,7 @@ return {
 }
 ```
 
-2025-10-17 23:42
+### 2025-10-17 23:42
 continuing on starship config
 how to insert emoji and unicode in linux with my system menu (`drun`?)
 DONE figure out which menu I run (fuzzel)
@@ -385,7 +385,7 @@ DONE change screenlocker to quickshell/noctalia (away from `swaylock`)
 niri hotkeys seem like extremely sane defaults. Also, the variable names are sane, too!
 DONE change niri logout keybinds to trigger quickshell logout
 
-2025-10-18 00:16
+### 2025-10-18 00:16
 want to change my noctalia profile picture (`~/.face`)
 want to copy my profile pictyre via `yazi` as `.face`
 added a `yazi` shell wrapper to be able to change the dir
@@ -404,7 +404,7 @@ end
 learned that you can press `F1` to display `yazi` keymaps
 move files via `x` (cut yank)
 
-2025-10-18 00:27
+### 2025-10-18 00:27
 found out how to quickshell IPC for logout from niri
 
 ```toml
@@ -416,13 +416,13 @@ DONE decide on `fuzzel`, `rofi`, `dmenu`, ... (bemenu, wofi, wmenu, ilia, ...) a
 TODO: save my dotfiles (don't want to lose them...)
 TODO: research yubikey for auth
 
-2025-10-18 00:48
+### 2025-10-18 00:48
 decided on `fuzzel`
 looking for unicode pickers, but this doesn't seem to be available. Closest is `bemoji` and `rofimoji` -- no unicode though?
 DONE remove `rofi`
 can also use `unipicker` and then add it to `fuzzel`
 
-2025-10-18 01:06
+### 2025-10-18 01:06
 removed `sway`, `manjaro-sway-settings`, ..
 check if the following are needed/useful
 
@@ -459,15 +459,15 @@ xdg-terminal-exec
 
 ```
 
-2025-10-18 01:11
+### 2025-10-18 01:11
 Added my preferred terminal char `↳`!
 
-2025-10-18 13:30
+### 2025-10-18 13:30
 `anyrun` seems as if it would do the perfect job for launching apps and searching for unicdoe <https://github.com/anyrun-org/anyrun?tab=readme-ov-file>
 `walker` is also a good contender
 THOUGHT a new file format that splits all TODO into separate 'threads', as these represent a decision-making fork; I can only do one thing at a time, and every additional TODO needs to be queued and done later. Having a journal that supports this mental model, where I select branches of TODO and journal down on them may also represent a true Zettelkasten approach
 
-2025-10-18 13:52
+### 2025-10-18 13:52
 Installed all of `walker`, `rofi`, `fuzzel` and `anyrun`
 don't like the `anyrun` symbols browser
 `walker` is the fastest, but needs to configure `elephant`
@@ -475,7 +475,7 @@ decided to set up walker
 `elephant service enable` and `systemctl --user start elephant.service`
 TODO: why is there not auto complete for `elephant` in `fish`?
 
-2025-10-18 14:28
+### 2025-10-18 14:28
 seems there is an OOO bug with walker
 trying to set a systemd service that restarts when hitting 500mb
 
@@ -497,12 +497,12 @@ Environment=GDK_BACKEND=wayland
 WantedBy=default.target
 ```
 
-2025-10-18 14:37
+### 2025-10-18 14:37
 cleaning up old packages
 removed `emacs`, `alacritty`, `autotiling`, `pamac`, `yay`
 `walker` starts slow, is the service not running properly?
 
-2025-10-18 22:50
+### 2025-10-18 22:50
 how to copy to clipboard in wayland? `wl-copy`
 fixed `walker` service with the help of _grok_
 
@@ -531,14 +531,14 @@ DONE use the faster launch command `nc -U /run/user/1000/walker/walker.sock` in 
 DONE walker directly closes and doesn't do anything..
 Not sure I want to continue struggling with `walker`...
 
-2025-10-19 00:05
+### 2025-10-19 00:05
 some more attempts at fixing walker, but it didn't work
 removed `walker` and `elephant`, waste of time
 
-2025-10-19 01:01
+### 2025-10-19 01:01
 played around with `anyrun`, but I don't like the visual style. it is very annoying to style, and the gtk4 css doesn't work as expected
 
-2025-10-19 14:35
+### 2025-10-19 14:35
 snooping around `anyrun` directory but gave up styling it
 let's just stick with `fuzzel`
 DONE investigate how to open dedicated emoji/unicode picker (maybe via ghostty?)
@@ -549,35 +549,35 @@ DONE set up lazy snacks zen for nvim
 actually, it's already set up by default :)
 DONE set up MPRIS keybinds to skip a song (can be done via quickshell)
 
-2025-10-19 15:36
+### 2025-10-19 15:36
 installed `dolphin`
 notice that all it's styling is broken (black white, invisible fonts, ..)
 removed `dolphin`
 fixed `yazi` change-directory-on-exit wrapper
 
-2025-10-19 16:53
+### 2025-10-19 16:53
 reading up on `bemoji`, don't like that they don't include full unicode
 configured `fuzzel` defaults, really like the man-page
 removed `bemoji`, `rofi`
 settled on `rofimoji`, which can also use `fuzzel`
 DONE figure out why rofimoji-fuzzel shows weird emoji chars (maybe because of the font?)
 
-2025-10-19 18:53
+### 2025-10-19 18:53
 fixed `rofimoji --selector fuzzel` showing outline-only emojis by adding `font=Hack:weight=medium:size=20,Noto Emoji:size=22` into my `fuzzel` config
 removed `swaylock`
 figured out that I can lock my screen by calling this quickshell IPC `qs -c noctalia-shell ipc call sessionMenu lockAndSuspend`
 TODO: mediakyes for quickshell `qs -c noctalia-shell ipc call media next`
 
-2025-10-19 19:30
+### 2025-10-19 19:30
 looking to set up ssh and gpg, again
 goal: unlock the keyring until I lock the screen again (or am idle 15 min)
 grok seems more useful for tech support than chatGPT
 
-2025-10-19 20:27
+### 2025-10-19 20:27
 discovered some zsh and bash config files -- should I remove them?
 TODO: notify my when I run a command for which I have a fish alias/function (like `yazi` instead of `y`)
 
-2025-10-19 20:43
+### 2025-10-19 20:43
 added a shortcut for opening my syncthing localhost url via `fuzzel` (by creating a .desktop file in `/home/jst/.local/share/applications`)
 I think this is a good way to remember localhost URLs (syncthing, paperless, synology-gui, gitea, pihole, ...)
 
@@ -601,7 +601,7 @@ TODO: look into SSHFS for remote-mounting to/from synology
 TODO: set up ssh aliases
 TODO: set up hypralax
 
-2025-10-19 21:53
+### 2025-10-19 21:53
 installed `nemo`
 looks nice, very similar to `pcmanfm`
 TODO: transform all my niri startups into systemd services, for better support
@@ -609,7 +609,7 @@ setup `niriswitcher`, very nice, fills a gap to make `niri` more useful (don't h
 TODO: take a look at `nirius` (<https://sr.ht/~tsdh/nirius/>)
 TODO: take a look at `stasis` for better idle handling (<https://github.com/saltnpepper97/stasis?tab=readme-ov-file>)
 
-2025-10-19 22:15
+### 2025-10-19 22:15
 I think I am mostly done configuring everything
 
 - niri and noctalia are configured
@@ -627,7 +627,7 @@ TODO
 - transform this writeup and post it on my website
 - wallpapers and theming with mutagen
 
-2025-10-19 22:36
+### 2025-10-19 22:36
 More ricing? Instead of quickshell there is also aylur :)
 TODO: also, i could check my icons and gtk theme
 DONE decrease `fuzzel` font size
@@ -640,7 +640,7 @@ removed `etcher`
 set `nemo` as default file launcher `xdg-mime default nemo.desktop inode/directory application/x-gnome-saved-search`
 TODO: `xdg-open` vs `gtk-launch`
 
-2025-10-20 20:38
+### 2025-10-20 20:38
 need to change gtk theme and everything... best if there is a way to write this to a config or have a gui?
 looking to install the _arc_ theme, but no idea how :)
 installed `gtk-tweaks`, but seems useless
@@ -655,14 +655,14 @@ function yank_to_clipboard -d "Insert latest killring entry into the system clip
 end
 ```
 
-2025-10-20 21:18
+### 2025-10-20 21:18
 check that themes are installed in `/usr/share/themes/Arc-Dark` and `/usr/share/icons/Papirus`
 it seems that `lxappearance` and `gnome-tweaks` are indeed the way to go.
 also check in `~/.config/gtk-3.0/settings.ini`, `~/.config/gtk-4.0/settings.ini`, `~/.config/environment.d/qt.conf`, `~/.config/Kvantum/kvantum.kvconfig` and `~/.config/qt5ct/qt5ct.conf` (5 and 6)
 I really like `Juno-Palenight` in combination with `Papirus-Dark`
 removed `pcmanfm-gtk3`
 
-2025-10-20 21:47
+### 2025-10-20 21:47
 figure out why `keychain` doesn't work properly -- should only store my auth when I need my ssh keys the first time, and not whenever I open `fish`...
 TODO: can I see which package installed which?
 TODO: show news in paru
@@ -679,12 +679,12 @@ if status is-interactive
 end
 ```
 
-2025-10-20 22:44
+### 2025-10-20 22:44
 added a desktop icon for fritz.box
 TODO: look into pihole (+ hardware) >> Desktop Beelink GK35 maybe?
 TODO: change firefox userchrome css to style the blank loading page to something dark (no more blinding white #fff) -- <https://stackoverflow.com/questions/26680708/customize-firefox-background-color-of-the-browser-between-page-load>
 
-2025-10-21 20:50
+### 2025-10-21 20:50
 figured out that my screenshots are saved in ~/Pictures/Screenshots/
 TODO: configure image viewer and (maybe) screenshot tool
 installing a script engine to block _Login with Google_ prompts.
@@ -704,7 +704,7 @@ if status is-login
 end
 ```
 
-2025-10-21 21:14
+### 2025-10-21 21:14
 also added `AddKeysToAgent yes` to my `.ssh/config`
 TODO: take a look at the `.XCompose` file
 removed `okular`
@@ -723,7 +723,7 @@ TODO: set up PDF viewer/editor (Document Viewer, Xournal, Firefox/Zen)
 TODO: see if I want to switch to Cascadia font (interstingly also the default font choide of Omarchy.. :))
 TODO: reinstall arch with disk encryption? :)
 
-2025-10-21 22:31
+### 2025-10-21 22:31
 set a few fish abbrevs and aliases
 
 ```fish
@@ -768,12 +768,12 @@ abbr --add gcad git commit -a --amend
 also found out that `fish` provides `open` by default, so no need for `xdg-open`
 TODO: backup my .dotfiles and version control them (stow?)
 
-2025-10-22 00:07
+### 2025-10-22 00:07
 I found the holy grail of dotfiles management -- [Dotfiles Management - mitxela.com](https://mitxela.com/projects/dotfiles_management)
 I created a .dotfiles folder in my home, did an init bare git on it, set to my root / and then add files to it via a helper function. No need for any other dotfiles management software! Universal git!
 TODO: look into git/exclude
 
-2025-10-24 11:04
+### 2025-10-24 11:04
 set my ublock to follow the recommended filters -- <https://github.com/yokoffing/filterlists>
 DONE block youtube recommendations and shorts -- <https://github.com/gijsdev/ublock-hide-yt-shorts>
 TODO: block 'login with google'
@@ -783,17 +783,17 @@ TODO: highlight todos in markdown/neovim :)
 TODO: look into fedora for thin client (for pihole)
 TODO: set auto suspend on linux
 
-2025-10-24 13:11
+### 2025-10-24 13:11
 TODO: allow to click on links in neovim
 E: works with `gx`, but not mapped in lazyvim
 TODO: dump this link somewhere -- <https://scrollguard.app/>
 TODO: get updates on new blogs (RSS)
 TODO: set up Jujutsu (as git replacement)
 
-2025-10-24 14:00
+### 2025-10-24 14:00
 TODO: look into fedora atomic images, they seem like another intersting alternative to `nix` and keeping an immutable system. maybe I could try to get this system working on fedora, and otherwise set up manjaro with file encryption?
 
-2025-10-24 16:05
+### 2025-10-24 16:05
 maybe change to rofi for a beautfiul fullscreen app launcher? (seen here -- <https://github.com/kianblakley/niri-land?tab=readme-ov-file>)
 TODO: look into [Amberol – Apps for GNOME](https://apps.gnome.org/Amberol/) music player
 set music keys for niri on via ipc (Mod+Alt+567 inc dec mute; 890 prev next pause)
@@ -802,28 +802,28 @@ installed `paru`
 TODO: improve bluetooth integration to allow to skip music (MPRIS?)
 TODO: set up `espanso`?
 
-2025-10-26 22:29
+### 2025-10-26 22:29
 installed `logseq`, `treesheets`, `freeplane`
 i'd like to set up freeplane with markdown to have a markdown canvas
 
-2025-10-27 18:08
+### 2025-10-27 18:08
 installed `smark.nvim`
 looking to set up markdown indent via Tab and S-Tab in nvim (can do `>>` and `<<`)
 decided to split `nvim` related config into a dedicated file
 TODO: neovim find a way to add auto-spacing between lines in markdown (the current file here shows everything inline)
 
-2025-10-27 21:30
+### 2025-10-27 21:30
 installed https://www.soimort.org/translate-shell/
 
-2025-10-28 15:23
+### 2025-10-28 15:23
 could set a shell screensaver (and/or use it as desktop/lockscreen wallpaper) -- https://github.com/attogram/bash-screensavers?tab=readme-ov-file or https://github.com/abishekvashok/cmatrix
 it may make sense to use `alacritty` for these types of things, as it is featureless but fast
 TODO: set up obsidian web clipper (or org-roam-protocol) -- https://addons.mozilla.org/en-US/firefox/addon/web-clipper-obsidian/ or https://github.com/deathau/markdownload
 
-2025-10-28 15:49
+### 2025-10-28 15:49
 think about multi-cursor in nvim
 
-2025-10-28 21:57
+### 2025-10-28 21:57
 DONE send audio alert when battery <10%
 
 ```bash
@@ -857,7 +857,7 @@ if [[ "$BAT_STATUS" == "Discharging" && "$PERCENT" -lt "$THRESHOLD" ]]; then
 fi
 ```
 
-2025-10-29T19:34
+### 2025-10-29T19:34
 installed `helix` and ran the `:tutor`
 may actually be a really cool tool. need snippets though
 there is also `kakoune`, which uses the same command paradigm, but is too extensible
@@ -869,38 +869,38 @@ alternative to `yazi`: `nnn`, `xplr`
 TODO: `yazi` inside of `nvim` -- [mikavilpas/yazi.nvim: A Neovim Plugin for the yazi terminal file manager](https://github.com/mikavilpas/yazi.nvim)
 set `helix` as default file editor in `yazi.toml`
 
-2025-10-29T20:53
+### 2025-10-29T20:53
 still configuring helix, set the initial config now
 came across this, which seems like yet another benefit of fedora immutable silverblue: https://docs.fedoraproject.org/en-US/fedora-silverblue/toolbox/
 want to install `hx-lsp` for helix via `mise`, but first need to install `mise use -g rust`: `mise use -g cargo:hx-lsp`
 
-2025-10-29T21:33
+### 2025-10-29T21:33
 Setting up `helix` with `marksman`, `prettier` and `ltex-ls-plus` (https://github.com/ltex-plus/ltex-ls-plus)
 TODO: jsut found https://strudel.cc/ to make live music
 
-2025-10-30 13:46
+### 2025-10-30 13:46
 found https://github.com/ShawnMcCool/quickshell-cheatsheet, looks cool
 will change back from `hx` to `nvim`. looked at `kakoune`, but nope, seems like a mess.
 removed `marksman`, `mpls`, `ltex-ls-plus`, `prettier`, `mise uninstall cargo:hx-lsp@`
 
-2025-10-30 17:41
+### 2025-10-30 17:41
 TODO: steal from this: a really cool digital garden -- https://meleu.dev/
 
-2025-10-31 13:27
+### 2025-10-31 13:27
 TODO: improve browser search by blacklisting specific websites (pinterest, ...)
 TODO: have a solution to manage photos on my NAS, sync with my phone, have albums
 
-2025-10-31 16:27
+### 2025-10-31 16:27
 TODO: if i ever switch to fedora silverblue and then manage via distrobox, https://flathub.org/en/apps/com.ranfdev.DistroShelf looks useful
 
-2025-11-01 14:56
+### 2025-11-01 14:56
 it's saturday and I should find a strategy to backup my files to my NAS >> [[linux-backup]]
 
-2025-11-01 21:04
+### 2025-11-01 21:04
 took a bit, but I finally managed it!
 Everything backuped (I hope) and also committed to my syno-git
 
-2025-11-02 11:39
+### 2025-11-02 11:39
 TODO: change linux greeter setup
 DONE is there a way to color man pages? `navi`, `qman`, ..
 installed `bat-extras` and can now do `batman`. 
@@ -909,19 +909,19 @@ Just doing `export MANPAGER="sh -c 'col -bx | batcat -l man -p'"` didn't work fo
 TODO: I'd like to know how to search with `fzf` in `batman` 
 discovered `&` in man pages which narrows to found lines
 
-2025-11-02 12:30
+### 2025-11-02 12:30
 installed `wikiman`
 removed `batman`
 now using `set -xU MANPAGER 'less -R --use-color -Dd+r -Du+b'
 set -xU MANROFFOPT '-P -c'`, as described in [Color output in console - ArchWiki](https://wiki.archlinux.org/title/Color_output_in_console#man)
 
-2025-11-02 14:18
+### 2025-11-02 14:18
 finally getting to set up a login manager (also called display manager)
 - looks cool, but I want a wallpaper [javalsai/lidm: A ✨fully✨ colorful customizable TUI display manager made in C for simplicity.](https://github.com/javalsai/lidm)
 - I think this one is it: https://github.com/rharish101/ReGreet
 `archlinux-tweak-tool` seems interesting
 
-2025-11-02 14:32
+### 2025-11-02 14:32
  did a system upgrade.
 Now I have an annoying bar at the bottom that shows my niri windows.
 Does it come from niri or niri-switcher? answer: this is the noctalia 'dock' TODO look into https://taskwarrior.org/ gave `niri-switcher` a try, not much different from `niriswitcher`.
@@ -929,12 +929,12 @@ GTK theming is cooler, but shows all windows from all screens by default.
 Don't see the benefit of configuring it
 
 
-2025-11-02 15:06
+### 2025-11-02 15:06
 not using regreet, as it requires a graphical session, and I don't want to mess with niri > regreet > niri loops.
 The setup is described in [Help with setting up with greetd greeter · YaLTeR/niri · Discussion #1276](https://github.com/YaLTeR/niri/discussions/1276), but I am afraid that a botched niri update prevents me from loggin in then I will use Tuigreet instead, as it doesn't require a graphical session E: it seems I already use `tuigreet` :)
 
 
-2025-11-02 15:38 the config I use: `/etc/greetd/config.toml`
+### 2025-11-02 15:38 the config I use: `/etc/greetd/config.toml`
 
 
 ```config
@@ -953,25 +953,25 @@ user = "jst"
 TODO: The internet recommends to use `niri-session`,
 but then notify doesn't get styled anymore -- `niri` works.
 
-2025-11-02 16:53
+### 2025-11-02 16:53
 added time display in my starship config
 
-2025-11-02 18:31
+### 2025-11-02 18:31
 vibe-coded an enormous function that uses TS text objects to split markdown sentences into separate lines,
 while ignoring code blocks,
 frontmatter and lists
 [[markdown-one-sentence-per-line]]
 
-2025-11-02 18:32
+### 2025-11-02 18:32
 to check the diff between before and after,
 I can do `git diff <file>`
 
-2025-11-03 16:31
+### 2025-11-03 16:31
 just discovered [9001/copyparty: Portable file server with accelerated resumable uploads, dedup, WebDAV, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file, no deps](https://github.com/9001/copyparty),
 which seems like the coolest webserver ever.
 TODO: dedicated post -- [introducing copyparty, the FOSS file server - YouTube](https://www.youtube.com/watch?v=15_-hgsX2V0)
 
-2025-11-03 17:09
+### 2025-11-03 17:09
 DONE when connected via a bluetooth headset,
 allow to change volume and music
 this can be done via 'regular' media keys -- [Bluetooth headset - ArchWiki](https://wiki.archlinux.org/title/Bluetooth_headset)
@@ -994,16 +994,16 @@ XF86AudioRaiseVolume allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAUL
 	Mod+Alt+0 allow-when-locked=true { spawn "playerctl" "play-pause"; }
 ```
 
-2025-11-03 17:29
+### 2025-11-03 17:29
 MONITOR there was something weird with my bluetooth;
 it didn't start in quickshell.
 I needed to first toggle it a few times in `blueman`/`bluetoothctl`
 
-2025-11-03 21:00
+### 2025-11-03 21:00
 Wrote a bit more about my editor setup and choice >> [[texteditor-vs-markdown-editor]]
 TODO: set up [Sioyek](https://sioyek.info/) as PDF viewr
 
-2025-11-06 15:44
+### 2025-11-06 15:44
 looking into local LLMs
 installed `ollama`, `golama` and `LM studio`
 TODO: set up photo management and tagging for my holiday pictures and snapshots
@@ -1014,26 +1014,26 @@ installed `vibe`
 downloading AI models
 TODO: AI TTS -- `chatterbox`, `tortoise tts`?
 
-2025-11-06 16:31
+### 2025-11-06 16:31
 change from `pip` to `uv`
 all the LLM tools make it necessary to have a more robust python setup
 The OSS 20B-ChatGPT is pretty useless :)
 
-2025-11-06 17:46
+### 2025-11-06 17:46
 added `~/.lmstudio/models` to my rysnc-ignore, so I don't backup 20 GB+ files
 
-2025-11-06 19:14
+### 2025-11-06 19:14
 DONE set up local CLI dictionary
 `dict` is the way to go,
 although there is also `stardict`
 unfortunately not all the [dictionaries](https://download.freedict.org/dictionaries/) are available in the AUR
 
-2025-11-06 20:34
+### 2025-11-06 20:34
 set up `sdcv`/`stardict` by downloading a bunch of dictionaries into my `set -xU STARDICT_DATA_DIR /home/<user>/.stardict/` folder
 needed to untar them: `for file in *.tar.xz; tar -xf $file; end`
 the output is ugly and contains HTML tags..
 
-2025-11-06 21:24
+### 2025-11-06 21:24
 downloaded a bunch more dictionary files from FreeDict
 find all `.dict.dz` and `.index` files in current dir and move them to parent
 ```fish
@@ -1047,10 +1047,10 @@ end
 list all folders in current dir: `ls -d */`
 delete all folders in current dir: `sudo trash */`
 
-2025-11-06 21:29
+### 2025-11-06 21:29
 I also installed the `devil` dictionary, lol
 
-2025-11-06 21:45
+### 2025-11-06 21:45
 needed to collect all the .dict.dz and .index files in `/usr/share/dictd` and write them to `/etc/dict/dict.conf`.
 ```fish
 #!/usr/bin/env fish
@@ -1081,34 +1081,34 @@ echo "Generated $outfile"
 ```
 it would be nice to have the phonetics for both languages, but who am I to complain?
 
-2025-11-07 13:31
+### 2025-11-07 13:31
 TODO: set up compose key (or unicode picker) for language cleaning
 >> [[daily-french]]
 
-2025-11-07 18:45
+### 2025-11-07 18:45
 found out that `C-Ret` makes a window fullscreen in niri
 E: it seems to just make the terminal fullscreen, so I guess ghostty specific?
 
-2025-11-08 12:45
+### 2025-11-08 12:45
 setting up Mullvad as VPN
 installed `mullvad-bin`
 removed `audacity`
 TODO: fix my xdg-defaults
 
-2025-11-08 15:07
+### 2025-11-08 15:07
 TODO: could look into [papis/papis](https://github.com/papis/papis) for managing sources, although I don't want to get into academia;
 maybe useful for capturing websites, videos, blogs, etc, and then refering to them in neovim. Or videos, movies I watched, books I read, to better identify patterns and great authors/artists
 TODO: look into zk -- or better said, into any way to quickly capture thoughts from the CLI
 In that sense, I really hate 'todos'; I perceive them as strict and robotic, and believe they will break some time in the future, as humans are not robots
 
-2025-11-08 21:33
+### 2025-11-08 21:33
 I guess I reached config fatigue. 
 Some things still to do,
 but I don't want to spend more time looking at github repos and reading readmes!
 I also don't want to write more pages on the blog, lol
 I unpacked `mixxx` and did some DJ'ing instead.
 
-2025-11-09 13:45
+### 2025-11-09 13:45
 changed some `niri` keybinds (and their title) to appear in the niri hotkey overview
 changed default width of `zen` browser to 0.8 screen width
 ```config
@@ -1119,19 +1119,19 @@ window-rule {
 ```
 to get the *app-id* we can do `niri msg pick-window`
 
-2025-11-09 14:49
+### 2025-11-09 14:49
 looking into music/audio players
 these are separate from media players -- music players are for listening to a
 collection of music
 media players are for opening a variety of media files (audio, video, ...)
 `amberol` is really cool, but it has problems with my non-GTK setup. 
 I guess the problems is the gtk portals? >> [Important Software · YaLTeR/niri Wiki](https://github.com/YaLTeR/niri/wiki/Important-Software)
-2025-11-09 16:01
+### 2025-11-09 16:01
 trying to add the missing portals
 `xdg-mime default nemo.desktop inode/directory application/x-gnome-saved-search`
 I guess I also need to fix my greetd script to use niri-session
 
-2025-11-09 17:27
+### 2025-11-09 17:27
 attempting to fix niri-session
 it seems that the `mako` service doesn't start correctly
 
@@ -1142,18 +1142,18 @@ ln -s /usr/lib/systemd/user/mako.service ~/.config/systemd/user/niri.service.wan
 just found out that niri cursor theme can be changed in the config!
 (doesn't mean I have a good theme in mind)
 
-2025-11-09 17:46
+### 2025-11-09 17:46
 fixed the notifications with `niri-session`!
 needed to create a `mako` config..
 
-2025-11-14 19:38
+### 2025-11-14 19:38
 looking for a way to quickly preview audio files from a big collection of many
 files
 added [boydaihungst/mediainfo.yazi](https://github.com/boydaihungst/mediainfo.yazi?tab=readme-ov-file) to `yazi`, but this just shows metadata
 now looking into cli music players
 installed `cmus`, does the job
 
-2025-11-14 22:10
+### 2025-11-14 22:10
 discovered [dberry/tag](https://github.com/jdberry/tag), which is a MacOSX file system tagger -- is something like this also available on Linux?
 either [tagspaces/tagspaces](https://github.com/tagspaces/tagspaces?tab=readme-ov-file) (paid?) or [TMSU](https://tmsu.org/)
 TODO come up with a filename tag system,
@@ -1167,34 +1167,34 @@ could use filename[tag1]
 could use filename--tag1--tag2 (i prefer this)
 [[filesystem-tagging]]
 
-2025-11-14 23:04
+### 2025-11-14 23:04
 RANDOM one of the coolest things I've seen this year -- [AI World Clocks](https://clocks.brianmoore.com/)
 installed `tmsu`
 just read that TMSU does not automatically track file system changes, ie. if a file moves or gets renamed
 
-2025-11-15 18:50
+### 2025-11-15 18:50
 installed `pactree` to check dependencies of a package
 `pactree -r` allows to see which package requires the target package
 
-2025-11-21 12:14
+### 2025-11-21 12:14
 looking into miracast and if my laptop suports Wifi Direct
 `iw dev`, `iw dev <adapter> info`, and `iw list | grep -A 20 "Supported interface modes"` >> look for P2P supported
 there is also sunlight-moonshine for game streaming -- I want to have a big screen for gaming, and stream my games there, instead of using a steam machine
 
-2025-11-24 16:12
+### 2025-11-24 16:12
 set up [fzf shell-integration](https://github.com/junegunn/fzf?tab=readme-ov-file#setting-up-shell-integration)
 this allows me to press `C-R` to fzf my previous command history
 also adds `C-T` to select files
 
-2025-11-24 19:27
+### 2025-11-24 19:27
 looking into `atuin`,
 which promises to be even cooler than the `fzf` search
 
-2025-11-30 15:43
+### 2025-11-30 15:43
 installed `reaper` and `reapack`, an audio DAW
 nvm, it's paid :)
 
-2025-12-01 13:02
+### 2025-12-01 13:02
 SD card arrived, want to install raspberry pi OS
 need to flash the image to the sd card
 `rpi-imager` fails because it doesn't find `kvantum` (which is installed)
@@ -1206,11 +1206,11 @@ now trying it via cli directly :: verify with `lsblk -f`, then `sudo xzcat ~/Dow
 finally `sync`, `sudo eject /dev/sdb`
 works
 
-2025-12-01 15:29
+### 2025-12-01 15:29
 want to find ssh-able devices in my network, as IPs get assigned dynamically
 installed `ifconfig` and `nmap`
 
-2025-12-01 21:09
+### 2025-12-01 21:09
 finished setting up [[pihole]]
 looking into document viewers
 installed `sioyek` and (re)installed `paperless`
@@ -1222,7 +1222,7 @@ looking at `immich`
 bah, I don't like self-hosted containers
 use `podman stop $(podman ps -q)` to stop all running docker containers
 
-2025-12-05 17:13
+### 2025-12-05 17:13
 want to connect to my new LG OLED tv via Miracast
 `gnome-network-displays` finds the tv, but then just shows 'error' when connecting
 The guide on [Miracast on Linux: A Comprehensive Guide — linuxvox.com](https://linuxvox.com/blog/miracast-linux/) has a few commands I can run, but then fails on the most critical step -- showing how to actually cast my screen
@@ -1238,20 +1238,20 @@ used `ares-setup-device` > add to get the right SSH key (found in .ssh) folder
 reused the ssh key to add the tv to dev-manager-desktop
 installed a bunch of applications
 
-2025-12-05 19:52
+### 2025-12-05 19:52
 installed `moonlight` on the tv
 installed `sunshine` on linux, started it
 can access sunshine from https://localhost:47990/apps
 added a .desktop file for sunshine
 
-2025-12-05 19:54
+### 2025-12-05 19:54
 added an auto-refresh for the webos-tokens : [LucifersCircle/webOS-Token-Refresh: Intended to refresh your webOS Dev Token on a set schedule with logs.](https://github.com/LucifersCircle/webOS-Token-Refresh)
 also took a look at `tvheadend`, but it requires a satellite connection/tuner
 
-2025-12-05 20:07
+### 2025-12-05 20:07
 removed `mkchromecast` and `gnome-network-displays`
 
-2025-12-05 20:29
+### 2025-12-05 20:29
 blocked LG webOS updates, as I don't want things to suddenly not work anymore
 added the following as `file:///home/user/pihole/my_adlist.txt`:
 
@@ -1261,43 +1261,117 @@ su.lge.com
 lgtvonline.lge.com
 ```
 
-2025-12-21 17:22
+### 2025-12-21 17:22
 installed `shotwell`, like it at lot from the first glance
 now I just need a strategy to backup and sync all my photos across devices + synology
 maybe Quickconnect? Or mounting the NAS? 
 TODO: set up Tailscale
 
-2025-12-22 00:38
+### 2025-12-22 00:38
 looking to create a windows install stick >> [[windows]]
 installed `ventoy`
 created bootable *bazzite* stick with 
 `lsblk` then `sudo dd bs=4M if=bazzite-gnome-nvidia-stable-live.iso of=/dev/sda1 status=progress oflag=sync`
 
-2025-12-24 20:41
+### 2025-12-24 20:41
 the bazzite stick doesn't work... it fails with a >grub recovery cli
 tried installing `unetbootin`, `rufus`, `etcher` these are all incompatible and don't work
 now trying with `ventoy` or plain `dd` again
 also installing Fedora `mediawriter` via flatpak.. (doesn't work either)
 check bad blocks on USB with `sudo badblocks -w -s -o error.log /dev/sdX`
 
-2025-12-24 23:11
+### 2025-12-24 23:11
 I had to do `sudo ventoy -i /dev/sda` instead of `ventoy sda`..
 TODO: how to show the notification history on linux?
 
-2025-12-24 23:33
+### 2025-12-24 23:33
 ventoy seems to work,
 but the bazzite live ISO shows a black screen
 
-2026-01-23 20:52
+### 2026-01-23 20:52
 reinstalled `paru`, as it broke due to broken *libalpm* dependencies
 (reinstalled via git)
 uninstalled `niriswitcher`, as `niri` now has a default alt-tab functionality
 
-2026-02-01 15:40
+### 2026-02-01 15:40
 created a private notes folder, as some things I don't want to publish and don't trust Github private so much :)
 added a `;d2` and a `;t` macro, which create a h2 date heading and a todo respectively
 also added a fish function `,n` to touch and open a monthly log book file in the private folder
 
-2026-02-01 15:43
+### 2026-02-01 15:43
 now looking into jj and how to initialize and configure it 
 added `jj util completion fish | source` to fish config
+`jj git init`, `jj commit` and `jj log` are all we need
+
+### 2026-02-10 18:01
+found three new bugs
+TODO: compose key doesn't work on `ghostty`
+TODO: freeplane has focus issues when alt-tabbing
+TODO: freeplane display scaling is way too big
+
+### 2026-02-10 18:33
+looking at `goldendict-ng` and `yomitan` for `anki` and language learning
+
+### 2026-02-10 21:07
+created `.dict` folder in my home to easily add more dictionaries
+goldendict-ng is amazing. I created a group for my FR vocabulary
+TODO: somehow connect goldendict, anki and freeplane
+
+### 2026-02-10 21:08
+having trouble running anki
+removed it, can't build from git.
+trying now via the docs on their website
+
+```sh
+tar xaf Downloads/anki-2XXX-linux-qt6.tar.zst
+cd anki-2XXX-linux-qt6
+sudo ./install.sh
+```
+
+### 2026-02-10 21:12
+works
+
+### 2026-02-10 22:15
+also added ankimon. damn, amazing :)
+
+### 2026-02-13 21:03
+looking to setup `rekordbox` on a VM
+installed 'virtualbox'
+
+```sh
+mhwd-kernel -li
+sudo pacman -Syu virtualbox linux66-virtualbox-host-modules
+# reboot
+paru  virtualbox-ext-oracle
+sudo gpasswd -a $USER vboxusers
+systemctl start libvirtd
+```
+
+
+### 2026-04-05T18:47
+I want to convert a `.md` into a `.pdf`
+installed `pandoc-cli` and `texlive-binextra`
+`pdflatex not found. Please select a different --pdf-engine or install pdflatex`
+`I can't find the format file 'pdflatex.fmt'!`
+still crashes
+`paru -S texlive-latex texlive-latexrecommended texlive-fontsrecommended`
+works
+
+## 2026-04-06T14:07
+saw some post on HN about better youtube searches
+installed `freetube-bin`
+removed my ublock youtube filters
+added Youtube Search Fixer addon to Firefox/Zen
+
+also added `drawio` desktop, as a local Miro alternative (game design diagrams)
+
+## 2026-04-14T21:06
+taking a small break from Godot dev (afraid of burnout.. :))
+instead, I went ahead and set up gdscript support on my lazyvim config
+- lsp setup
+- conform.nvim setup to format gdscript on save (via `gdscript-formatter`)
+
+## 2026-04-15 12:02
+I want to take a look at my syno+git setup again
+I dumped it somewhere above in my log, but now I don't remember what I did and am too lazy to search for 'git'
+Likely I should write a dedicated man page?
