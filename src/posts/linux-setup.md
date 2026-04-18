@@ -1375,3 +1375,15 @@ instead, I went ahead and set up gdscript support on my lazyvim config
 I want to take a look at my syno+git setup again
 I dumped it somewhere above in my log, but now I don't remember what I did and am too lazy to search for 'git'
 Likely I should write a dedicated man page?
+
+replaced `tealdeer` with `tlrc`. keeps the tldr command though
+`tldr` is not what I need (or, more specifically, `tldr` is just .md files in a special folder with a cli search, and I can do that better with other tools)
+installed `zk`
+want to set up a dedicated wiki that is not verbose and just tells me commands and file locations, so i don't have to read 1000 lines in this log
+created it in `/home/jst/Documents/2-Areas/wiki` (zk init)
+
+## 2026-04-18 16:35
+edited `/etc/ssh/sshd_config.d/post-quantum.conf` to enable post-quantum key exchange algorithms
+```conf
+KexAlgorithms sntrup761x25519-sha512@openssh.com,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group14-sha256
+```
