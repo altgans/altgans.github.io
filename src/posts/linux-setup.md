@@ -1387,3 +1387,15 @@ edited `/etc/ssh/sshd_config.d/post-quantum.conf` to enable post-quantum key exc
 ```conf
 KexAlgorithms sntrup761x25519-sha512@openssh.com,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group14-sha256
 ```
+
+## 2026-04-26 22:34
+
+Installed 'pre-commit' to set up my hooks for `aider` in a manageable way
+
+## 2026-05-03 12:44
+
+Installed `lazyjj` as `jj` diff tool, as well as `difftastic`.
+
+Set `difftastic` as diff tool in jj config: 
+
+`diff-formatter = ["difft", "--color=always", "$left", "$right"]`
